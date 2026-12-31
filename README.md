@@ -5,10 +5,10 @@ Our objective is to provide backward compatibility till Windows 2000 Professiona
 Our application has the following tech stack, and it uses the GNU General Public Version 3.0 License, and our application source is open to everyone
 and may use them as long as they adhere to our license:
 
-Python 3.13.7 (for the frontend and GUI)
-C++ (for our engine)
-C (for heavy and aggressive compression and optimization)
-PyQt6, QWebEngine, and NumPy were used in Python.
+- Python 3.13.7 (for the frontend and GUI)
+- C++ (for our engine)
+- C (for heavy and aggressive compression and optimization)
+- PyQt6, QWebEngine, and NumPy were used in Python.
 
 Kuwantum, (derived from Quantum)
 
